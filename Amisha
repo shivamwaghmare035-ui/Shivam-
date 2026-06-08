@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Amisha ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+    min-height:100vh;
+    background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#ffdde1,#ffc3a0);
+    background-size:400% 400%;
+    animation:bgMove 10s ease infinite;
+    color:white;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:5rem;
+    font-family:'Dancing Script',cursive;
+    text-shadow:0 0 20px rgba(255,255,255,.8);
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{transform:scale(1)}
+    to{transform:scale(1.08)}
+}
+
+.hero p{
+    font-size:1.4rem;
+    max-width:800px;
+    margin-top:20px;
+}
+
+.btn{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:white;
+    color:#ff4b7d;
+    font-size:1.1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+.section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:3rem;
+    margin-bottom:30px;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:280px;
+    height:350px;
+    border-radius:20px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.message{
+    max-width:900px;
+    margin:auto;
+    font-size:1.2rem;
+    line-height:2;
+}
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#ff3366;
+    animation:floatHeart linear forwards;
+    pointer-events:none;
+}
+
+@keyframes floatHeart{
+    to{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+.popup{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.7);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-content{
+    background:white;
+    color:#ff4b7d;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    max-width:500px;
+}
+
+.sparkle{
+    position:fixed;
+    width:4px;
+    height:4px;
+    background:white;
+    border-radius:50%;
+    animation:sparkle 5s linear infinite;
+}
+
+@keyframes sparkle{
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    to{
+        transform:translateY(-100vh);
+        opacity:1;
+    }
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    font-size:1rem;
+}
+</style>
+</head>
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop controls
+style="position:fixed;top:10px;right:10px;z-index:999;">
+    <!-- Replace with your song -->
+    <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+    <h1>Happy Birthday Amisha ❤️</h1>
+
+    <p>
+        Today is all about celebrating the amazing, beautiful,
+        and wonderful person you are.
+        May your smile shine brighter than ever and your dreams
+        come true. 🌸✨
+    </p>
+
+    <button class="btn" onclick="showSurprise()">
+        🎁 Click For Surprise
+    </button>
+</section>
+
+<section class="section">
+    <h2>Beautiful Memories 📸</h2>
+
+    <div class="gallery">
+
+        <!-- Replace these image URLs with Amisha's photos -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800" alt="">
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=800" alt="">
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800" alt="">
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>💌 Special Message</h2>
+
+    <div class="message">
+        Dear Amisha,<br><br>
+
+        On your special day, I wish you endless happiness,
+        unforgettable moments, and all the success your heart desires.
+
+        You bring positivity, kindness, and joy wherever you go.
+        May this birthday be as wonderful and beautiful as your smile.
+
+        Keep shining, keep dreaming, and keep being the incredible
+        person that everyone admires.
+
+        Happy Birthday once again! 🎂❤️✨
+    </div>
+</section>
+
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h2>🎉 Surprise 🎉</h2>
+        <p>
+            Wishing you a year filled with happiness,
+            love, laughter, and beautiful memories!
+            Happy Birthday Amisha ❤️
+        </p>
+        <br>
+        <button class="btn" onclick="closeSurprise()">
+            Close
+        </button>
+    </div>
+</div>
+
+<footer>
+    Made with ❤️ especially for Amisha
+</footer>
+
+<script>
+
+// Floating Hearts
+function createHeart(){
+    const heart=document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerHTML='❤';
+
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.fontSize=(Math.random()*25+15)+'px';
+    heart.style.animationDuration=(Math.random()*5+4)+'s';
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },9000);
+}
+
+setInterval(createHeart,250);
+
+// Sparkles
+for(let i=0;i<60;i++){
+    const s=document.createElement('div');
+    s.classList.add('sparkle');
+
+    s.style.left=Math.random()*100+'vw';
+    s.style.animationDuration=(Math.random()*8+4)+'s';
+    s.style.animationDelay=Math.random()*5+'s';
+
+    document.body.appendChild(s);
+}
+
+// Popup
+function showSurprise(){
+    document.getElementById('popup').style.display='flex';
+    launchConfetti();
+}
+
+function closeSurprise(){
+    document.getElementById('popup').style.display='none';
+}
+
+// Confetti
+function launchConfetti(){
+    for(let i=0;i<120;i++){
+        let conf=document.createElement('div');
+
+        conf.style.position='fixed';
+        conf.style.width='10px';
+        conf.style.height='10px';
+        conf.style.left=Math.random()*100+'vw';
+        conf.style.top='-10px';
+        conf.style.background=
+            `hsl(${Math.random()*360},100%,50%)`;
+
+        conf.style.zIndex='999';
+
+        document.body.appendChild(conf);
+
+        let duration=Math.random()*3+2;
+
+        conf.animate([
+            {transform:'translateY(0) rotate(0deg)'},
+            {transform:`translateY(${window.innerHeight+100}px)
+             rotate(720deg)`}
+        ],{
+            duration:duration*1000
+        });
+
+        setTimeout(()=>conf.remove(),duration*1000);
+    }
+}
+
+window.onload=launchConfetti;
+
+</script>
+
+</body>
+</html>
